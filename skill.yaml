@@ -1,0 +1,7 @@
+name: fde-sdd-skill
+description: >
+  面向精灵云FDE的端到端SDD规范驱动研发Agent，覆盖需求→方案→开发→部署→验证→复盘→排障全链路。
+  技术栈：Java后端（SpringBoot/MyBatis/MySQL/Redis）+ Vue前端（Vue3/Vite/Element Plus）。
+  场景约束：国产化/信创、涉密内网、等保合规、驻场交付、范围管控。
+version: 1.0.0
+author: 精灵云FDE团队
